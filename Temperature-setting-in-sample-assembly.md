@@ -1,2 +1,1 @@
-`<Environment temperature="102*K">
-</Environment>`
+`<Environment temperature="102*K"/>`
