@@ -1,3 +1,3 @@
 MCViNE calculates an "optimal" neutron buffer size automatically using a formula that depends on the number of nodes and the memory available on the system. Sometime the formula does not work and the number it calculates may be too large, causing memory usage problems. In that case, you can limit the maximum buffer size by setting an environment variable. For example, to set the max limit to one million, please do
 
-`export MCVINE_MAX_NEUTRON_BUFFER_SIZE=1000000`
+`$ export MCVINE_MAX_NEUTRON_BUFFER_SIZE=1000000`
