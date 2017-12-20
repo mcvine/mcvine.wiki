@@ -2,6 +2,6 @@ MCViNE calculates an "optimal" neutron buffer size automatically using a formula
 
 `$ export MCVINE_MAX_NEUTRON_BUFFER_SIZE=1000000`
 
-The following is helpful in determining the effect of "neutron buffer size" on memory usage. The neutron buffer size is the number of neutrons in the buffer for each core running the mcvine simulation. Each neutron is represented by ~10 doubles. Each double is 8bytes. So the total memory in bytes needed for all buffers is
+The following is helpful in determining the effect of "neutron buffer size" on memory usage. The neutron buffer size is the number of neutrons in the buffer for each core running the mcvine simulation. Each neutron is represented by ~10 doubles. Each double is 8bytes. So the total memory in bytes needed for all buffers is about
 
-    N_parallel_cores X 80 X buffer_size
+    N_parallel_cores X 100 X buffer_size
