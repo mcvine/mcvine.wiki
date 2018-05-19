@@ -1,0 +1,1 @@
+See https://github.com/mcvine/mcstas2mcvine
