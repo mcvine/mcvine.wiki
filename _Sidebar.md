@@ -7,5 +7,6 @@
   * [[Limit-the-buffer-size]]
   * [[Troubleshooting-SEQUOIA-beam-simulation]]
   * [[Collimator-Shape]]
+  * [[Connecting-McStas-and-MCViNE-simulations]]
 * Dev
   * [[Convert-mcstas-instrument-spec-to-mcvine-script]]
