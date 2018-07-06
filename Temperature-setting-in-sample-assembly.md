@@ -5,7 +5,7 @@ To set temperature to 102 Kelvin, add the following to a sample assembly xml fil
 <br>
 <br>
 
-Here is an example `sampleassembly.xml` file
+Here is an example `sampleassembly.xml` file that explicitly set temperature.
 
 ```
 <?xml version="1.0"?>
