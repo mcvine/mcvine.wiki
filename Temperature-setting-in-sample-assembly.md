@@ -28,8 +28,7 @@ Here is an example `sampleassembly.xml` file that explicitly set temperature.
     <Register name="fccNi-plate" position="(0,0,0)" orientation="(0,0,0)"/>
   </LocalGeometer>
 
-  <Environment temperature="300*K">
-  </Environment>
+  <Environment temperature="300*K"/>
 
 </SampleAssembly>
 ```
