@@ -1,6 +1,6 @@
 From MICAS furnace example
 
-sample assembly
+## sample assembly
 ```
 <?xml version="1.0"?>
 
@@ -18,7 +18,7 @@ sample assembly
 This limits the maximum number of scatterings among scatters to 5 times.
 
 
-a scatterer
+## Within a scatterer
 
 ```
 <homogeneous_scatterer 
