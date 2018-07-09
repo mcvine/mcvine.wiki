@@ -15,6 +15,7 @@ sample assembly
 ...
 </SampleAssembly>
 ```
+This limits the maximum number of scatterings among scatters to 5 times.
 
 
 a scatterer
