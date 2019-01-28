@@ -3,6 +3,7 @@
   * [[Temperature-setting-in-sample-assembly]]
   * [[Shapes]]
   * [[multiple-scattering-configurations]]
+  * [[Create-powder-diffraction-peaks-data-from-cif-file]]
 * Misc.
   * [[Limit-the-buffer-size]]
   * [[Troubleshooting-SEQUOIA-beam-simulation]]
