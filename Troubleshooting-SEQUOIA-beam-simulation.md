@@ -11,6 +11,13 @@ $ python -c "from mcni.neutron_storage import merge_and_normalize as man; man('n
 ```
 $ python -c "from mcni.components.HistogramBasedMonitorMixin import merge_and_normalize as man; man('IE.h5', '.'); man('mon1-tof.h5', '.'); man('mon2-tof.h5', '.') "
 ```
+
+This step could be parallalized:
+
+```
+$ mpirun -np 10 python -c "from mcni.components.HistogramBasedMonitorMixin import merge_and_normalize as man; man('IE.h5', '.'); man('mon1-tof.h5', '.'); man('mon2-tof.h5', '.') "
+```
+
 4. Run post-processing script (assume Ei=100. please change accordingly):
 ```
 $ cd /path/to/sim/
