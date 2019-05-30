@@ -1,0 +1,45 @@
+# Install mcvine
+
+```
+$ module purge
+$ module load anaconda2
+$ conda config --add channels conda-forge
+$ conda config --add channels diffpy
+$ conda config --add channels mantid
+$ conda config --add channels mcvine
+$ conda create -n mcvine python=2
+$ source activate mcvine
+$ conda install openmpi mcvine
+```
+
+# Test mpi
+Submit the following script
+```
+#!/bin/bash
+
+#PBS -N test_mpi4py_mcvine
+#PBS -l nodes=5:ppn=36
+#PBS -l walltime=0:00:10:00
+#PBS -W group_list=cades-virtues
+#PBS -A sns
+#PBS -l qos=std
+#PBS -q skylake
+
+
+## main program ##
+
+module purge
+module load anaconda2
+source activate mcvine
+module load PE-gnu/3.0
+module load openmpi
+
+# Switch to the working directory (path of your PBS script)
+cd $PBS_O_WORKDIR
+
+# Test run
+mpirun -np 180  python -c "from mpi4py import MPI; print MPI.COMM_WORLD.Get_rank(), MPI.COMM_WORLD.Get_size()"
+
+# exit
+exit 0
+```
