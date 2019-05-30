@@ -10,6 +10,7 @@
   * [[Troubleshooting-SEQUOIA-beam-simulation]]
   * [[Collimator-Shape]]
   * [[Connecting-McStas-and-MCViNE-simulations]]
+  * [[Run-mcvine-at-CADES]]
 * Dev
   * [[Convert-mcstas-instrument-spec-to-mcvine-script]]
   * [[Dev:-compile-updated-mcstas-component]]
