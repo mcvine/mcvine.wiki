@@ -12,6 +12,13 @@ $ source activate mcvine
 $ conda install openmpi mcvine
 ```
 
+# Create ~/.mantid/instrument/Facilities.xml
+
+```$ mkdir -p ~/.mantid/instrument
+```
+
+Then download Facilities.xml from https://github.com/mantidproject/mantid/blob/master/instrument/Facilities.xml
+
 # Test mpi
 Submit the following script
 ```
