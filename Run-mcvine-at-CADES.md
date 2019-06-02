@@ -53,4 +53,4 @@ mpirun -np 180  python -c "from mpi4py import MPI; print MPI.COMM_WORLD.Get_rank
 # exit
 exit 0
 ```
-If things are working correctly, we should see in the output random numbers from 0 to 179.
+If things are working correctly, we should see in the output random integers from 0 to 179.
