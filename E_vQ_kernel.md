@@ -1,4 +1,4 @@
-Example spec
+Example kernel spec
 
 ```
 <E_vQ_Kernel 
@@ -7,3 +7,8 @@ Example spec
 	Emax="90*meV"
 	/>
 ```
+In the example the `E_Q` expression is fairly complex. 
+The `h`, `k`, `l` were first computed from `Qx`, `Qy`, `Qz`, and then some more intermediate variables were defined, and
+the `E_Q` expression is constructed in the last expression.
+
+The `S_Q` can also be more sophisticated. It can be expressed in terms of `Qx` `Qy` `Qz` `Q` and `s`.
