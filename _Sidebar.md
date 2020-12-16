@@ -5,6 +5,7 @@
   * [[multiple-scattering-configurations]]
   * [[Create-powder-diffraction-peaks-data-from-cif-file]]
   * [[Convert-phonon-DOS-data-from-ascii-to-hdf5-histogram-file]]
+  * [[E_vQ_kernel]]
 * Misc.
   * [[Limit-the-buffer-size]]
   * [[Troubleshooting-SEQUOIA-beam-simulation]]
