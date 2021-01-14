@@ -99,7 +99,7 @@ which mcvine
 mcvine instruments sequoia beam --E=30.0 --fermi_nu=120.0 --fermi_chopper=700-3.56-AST --ncount=1e7 --nodes=10 --T0_nu=60.0
 ```
 
-# 2018: old. does not seem to work now
+# 2019: old. does not seem to work now
 ## Connect to `virtues.sns.gov`
 
 ## Install mcvine
