@@ -47,7 +47,7 @@ export CFLAGS="-I/home/97n/.conda/envs/mcvine/include/python3.6m -I/home/97n/.co
 #SBATCH -A birthright
 #SBATCH -J ttt
 #SBATCH -p burst
-#SBATCH --mail-user=linjiao@ornl.gov
+#SBATCH --mail-user=user@ornl.gov
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mem=0
 #SBATCH -t 00:10:00
@@ -68,6 +68,7 @@ mpirun -np 2 python -c "from mpi4py import MPI; print(MPI.COMM_WORLD.Get_rank())
 ```
 
 ## Test job script 2
+```
 #!/bin/bash
 
 #SBATCH -N 1
@@ -76,7 +77,7 @@ mpirun -np 2 python -c "from mpi4py import MPI; print(MPI.COMM_WORLD.Get_rank())
 #SBATCH -A birthright
 #SBATCH -J ttt
 #SBATCH -p burst
-#SBATCH --mail-user=linjiao@ornl.gov
+#SBATCH --mail-user=user@ornl.gov
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mem=0
 #SBATCH -t 00:10:00
@@ -94,7 +95,7 @@ which mcvine
 
 # mcvine
 mcvine instruments sequoia beam --E=30.0 --fermi_nu=120.0 --fermi_chopper=700-3.56-AST --ncount=1e7 --nodes=10 --T0_nu=60.0
-
+```
 
 # 2018: old. does not seem to work now
 ## Connect to `virtues.sns.gov`
