@@ -5,7 +5,7 @@
 ### Install mcvine using conda
 ```
 $ module purge
-$ module load module load anaconda3/5.1.0
+$ module load anaconda3/5.1.0
 $ module load PE-gnu
 $ module load mpich/3.2
 $ conda config --add channels conda-forge
@@ -24,7 +24,7 @@ $ rm -f mpi*
 $ cd ~/.conda/envs/mcvine/lib/python3.6/site-packages
 $ rm -rf mpi4py*
 ```
-### Reinstall mpi4py
+### Reinstall mpi4py within the mcvine conda environment
 
 * Download mpi4py source: mpi4py-3.0.3.tar.gz
 * Remove `-fno-plt` from the cflags from `python3-config --cflags` command and set `CFLAGS`
@@ -35,7 +35,7 @@ export CFLAGS="-I/home/97n/.conda/envs/mcvine/include/python3.6m -I/home/97n/.co
 ```
 * run `setup.py` to install
 
-## init ~/.mantid if necessary
+## Create ~/.mantid if necessary
 
 ```$ git clone https://github.com/yxqd/dotmantid.git ~/.mantid```
 
