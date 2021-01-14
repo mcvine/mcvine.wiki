@@ -28,6 +28,8 @@ $ rm -rf mpi4py*
 
 * Download mpi4py source: mpi4py-3.0.3.tar.gz
 * Remove `-fno-plt` from the cflags from `python3-config --cflags` command and set `CFLAGS`
+
+For example
 ```
 export CFLAGS="-I/home/97n/.conda/envs/mcvine/include/python3.6m -I/home/97n/.conda/envs/mcvine/include/python3.6m  -Wno-unused-result -Wsign-compare -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong  -O3 -pipe  -fdebug-prefix-map==/usr/local/src/conda/- -fdebug-prefix-map==/usr/local/src/conda-prefix -fuse-linker-plugin -ffat-lto-objects -flto-partition=none -flto -DNDEBUG -fwrapv -O3 -Wall"
 ```
