@@ -12,28 +12,9 @@ $ conda config --add channels conda-forge
 $ conda config --add channels diffpy
 $ conda config --add channels mantid
 $ conda config --add channels mcvine
-$ conda create -n mcvine -c mcvine/label/unstable mcvine=1.4.0 mcvine-core=1.4.1.dev python=3
-$ source activate mcvine
+$ conda create -n mcvine3 -c mcvine/label/unstable mcvine=1.4.0 mcvine-core=1.4.1.dev python=3 openmpi
+$ source activate mcvine3
 ```
-### Remove mpi and mpi4py installed with mcvine
-```
-$ cd ~/.conda/envs/mcvine/lib
-$ rm -f libmpi*
-$ cd ~/.conda/envs/mcvine/bin
-$ rm -f mpi*
-$ cd ~/.conda/envs/mcvine/lib/python3.6/site-packages
-$ rm -rf mpi4py*
-```
-### Reinstall mpi4py within the mcvine conda environment
-
-* Download mpi4py source: mpi4py-3.0.3.tar.gz
-* Remove `-fno-plt` from the cflags from `python3-config --cflags` command and set `CFLAGS`
-
-For example
-```
-export CFLAGS="-I/home/97n/.conda/envs/mcvine/include/python3.6m -I/home/97n/.conda/envs/mcvine/include/python3.6m  -Wno-unused-result -Wsign-compare -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong  -O3 -pipe  -fdebug-prefix-map==/usr/local/src/conda/- -fdebug-prefix-map==/usr/local/src/conda-prefix -fuse-linker-plugin -ffat-lto-objects -flto-partition=none -flto -DNDEBUG -fwrapv -O3 -Wall"
-```
-* run `setup.py` to install
 
 ## Create ~/.mantid if necessary
 
@@ -57,11 +38,9 @@ export CFLAGS="-I/home/97n/.conda/envs/mcvine/include/python3.6m -I/home/97n/.co
 #SBATCH -e ./error.txt
 module purge
 module load anaconda3/5.1.0
-module load mpich/3.2
-module load PE-gnu
 
 #source activate mcvine
-export PATH=$HOME/.conda/envs/mcvine/bin:$PATH
+export PATH=$HOME/.conda/envs/mcvine3/bin:$PATH
 which python
 which mcvine
 
@@ -87,11 +66,9 @@ mpirun -np 2 python -c "from mpi4py import MPI; print(MPI.COMM_WORLD.Get_rank())
 #SBATCH -e ./error.txt
 module purge
 module load anaconda3/5.1.0
-module load mpich/3.2
-module load PE-gnu
 
 #source activate mcvine
-export PATH=$HOME/.conda/envs/mcvine/bin:$PATH
+export PATH=$HOME/.conda/envs/mcvine3/bin:$PATH
 which python
 which mcvine
 
