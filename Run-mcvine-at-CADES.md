@@ -6,8 +6,6 @@
 ```
 $ module purge
 $ module load anaconda3/5.1.0
-$ module load PE-gnu
-$ module load mpich/3.2
 $ conda config --add channels conda-forge
 $ conda config --add channels diffpy
 $ conda config --add channels mantid
