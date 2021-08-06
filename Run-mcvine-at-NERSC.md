@@ -20,9 +20,10 @@ MPICC="cc -shared" pip install --no-binary=mpi4py mpi4py
 ```$ git clone https://github.com/yxqd/dotmantid.git ~/.mantid```
 
 ## Test job script 1
+Script
 ```
 #!/bin/bash
-#testmpi.sh
+#test-mpi.sh
 
 #SBATCH --qos=debug
 #SBATCH --time=5
@@ -30,14 +31,18 @@ MPICC="cc -shared" pip install --no-binary=mpi4py mpi4py
 #SBATCH --tasks-per-node=32
 #SBATCH --constraint=haswell
 
-. $HOME/.use-conda-0
-conda activate mcvine-py38
+export MCVINE_MPI_LAUNCHER=slurm
+export HDF5_USE_FILE_LOCKING=FALSE
+export PATH=$HOME/.conda/envs/mcvine-py38/bin:$PATH
+
 srun -n 2 python -c "from mpi4py import MPI; print(MPI.COMM_WORLD.Get_rank())"
 ```
 
-`~/.use-conda-0` is the script to init conda at `/usr/common/software/python/3.8-anaconda-2020.11/bin/conda`
-
-`$ sbatch test-mpi.sh`
+Run
+```
+$ sbatch test-mpi.sh
+$ sqs
+```
 
 ## More examples
 See https://github.com/mcvine/training/blob/master/nersc/
