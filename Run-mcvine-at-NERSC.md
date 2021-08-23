@@ -46,3 +46,21 @@ $ sqs
 
 ## More examples
 See https://github.com/mcvine/training/blob/master/nersc/
+
+## Use mcvine in jupyter.nersc.gov jupyter notebook/lab environment
+
+* Installed ipykernel in mcvine-py38
+* Added kernel spec file `~/.local/share/jupyter/kernels/mcvine/kernel.json`
+  ```
+  {                                                                                                                                                                                                      
+   "argv": [                                                                                                                                                                                             
+    "~~~HOME~~~/.conda/envs/mcvine-py38/bin/python",                                                                                                                                        
+    "-m",                                                                                                                                                                                                
+    "ipykernel_launcher",                                                                                                                                                                                
+    "-f",                                                                                                                                                                                                
+    "{connection_file}"                                                                                                                                                                                  
+   ],                                                                                                                                                                                                    
+   "display_name": "mcvine",                                                                                                                                                                             
+   "language": "python"                                                                                                                                                                                  
+  }
+  ```
