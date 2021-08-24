@@ -23,7 +23,7 @@ module clear
 module load impi/2020
 module load gcc/8.3.0
 module load mpich/3.3.1-debug
-module load /global/homes/j/jiaolin/software/mcstas/2.7/bin/mcstas
+module load /global/homes/j/jiaolin/software/mcstas/2.7/module
 mcstas -t -o test.c test.instr
 mpicc -O2 -lm  -DUSE_MPI -o test test.c
 ```
