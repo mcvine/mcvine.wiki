@@ -69,3 +69,7 @@ See https://github.com/mcvine/training/blob/master/nersc/
 Interactive session
 
 ```salloc --nodes 1 --qos interactive --time 01:00:00 --constraint haswell```
+
+Cancel jobs
+
+```scancel ...```
