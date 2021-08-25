@@ -64,3 +64,8 @@ See https://github.com/mcvine/training/blob/master/nersc/
    "language": "python"                                                                                                                                                                                  
   }
   ```
+
+# Useful commands
+Interactive session
+
+```salloc --nodes 1 --qos interactive --time 01:00:00 --constraint haswell```
