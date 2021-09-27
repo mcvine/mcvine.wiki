@@ -1,5 +1,7 @@
 **This note is about mcstas not mcvine.**
 
+**This recipe was found by Dr. Serena Chen**
+
 # Install
 
 Follow https://github.com/McStasMcXtrace/McCode/blob/master/INSTALL-McStas-2.x/Linux/src/README.md
