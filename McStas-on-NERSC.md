@@ -1,6 +1,6 @@
 **This note is about mcstas not mcvine.**
 
-**This recipe was found by Dr. Serena Chen**
+**This recipe was found by Dr. Serena Chen and Dr. Uli Wildgruber**
 
 # Install
 
