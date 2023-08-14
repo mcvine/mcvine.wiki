@@ -18,3 +18,4 @@
   * [[Convert-mcstas-instrument-spec-to-mcvine-script]]
   * [[Dev:-compile-updated-mcstas-component]]
   * [[Steps-to-Adapt-a-McStas-component]]
+  * [[Update-doc]]
